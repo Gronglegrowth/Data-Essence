@@ -1,0 +1,6 @@
+{
+  "type": "halcyon:entropic_processing",
+  "input": { "item": "halcyon:polished_obsidian", "count": 2 },
+  "time": 200,
+  "result": { "id": "minecraft:obsidian", "count": 1 }
+}

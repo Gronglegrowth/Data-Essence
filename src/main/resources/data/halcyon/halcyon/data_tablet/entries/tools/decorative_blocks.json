@@ -16,7 +16,8 @@
       "type": "halcyon:crafting",
       "recipes": [
         "halcyon:fabrication/decoration/polished_obsidian",
-        "halcyon:smelting/polished_obsidian"
+        "halcyon:smelting/polished_obsidian",
+        "halcyon:entropic_processing/polished_obsidian"
       ],
       "text": {
         "translate": "data_tablet.pages.decorative_blocks.page2.text"
