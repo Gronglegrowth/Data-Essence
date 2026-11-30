@@ -167,8 +167,8 @@ public class CraftingPage extends TextPage {
     public void renderSizedIngredientWithTooltip(DataTabletScreen screen, GuiGraphics graphics, SizedIngredient item, int x, int y, int mouseX, int mouseY) {
         if (!item.ingredient().isEmpty()) {
             ItemStack currentItem = item.getItems()[(screen.ticks / 20) % item.getItems().length];
-            // TODO count does not actually render???
             graphics.renderItem(currentItem, x, y);
+            graphics.renderItemDecorations(Minecraft.getInstance().font, currentItem, x, y);
             if (mouseX >= x && mouseY >= y) {
                 if (mouseX <= x + 16 && mouseY <= y + 16) {
                     showTooltip = true;
