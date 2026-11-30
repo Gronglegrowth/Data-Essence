@@ -205,6 +205,9 @@ public class ClientStartupEvents {
         event.register(ItemRegistry.MOLD_PANEL.get(), ItemDecorators.shapingImpression);
         event.register(ItemRegistry.ECLIPTRUM_MOLD_ROD.get(), ItemDecorators.shapingImpression);
         event.register(ItemRegistry.ECLIPTRUM_MOLD_PANEL.get(), ItemDecorators.shapingImpression);
+
+        event.register(BlockRegistry.ESSENCE_BATTERY.get().asItem(), ItemDecorators.essenceBarDecoration);
+        event.register(BlockRegistry.LUNAR_ESSENCE_BATTERY.get().asItem(), ItemDecorators.essenceBarDecoration);
     }
 
     @SubscribeEvent

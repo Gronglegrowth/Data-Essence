@@ -1,5 +1,6 @@
 package EsetKalenko.Halcyon.block.storage;
 
+import EsetKalenko.Halcyon.Halcyon;
 import EsetKalenko.Halcyon.api.DataNEssenceRegistries;
 import EsetKalenko.Halcyon.api.item.ItemEssenceContainer;
 import EsetKalenko.Halcyon.registry.DataComponentRegistry;
@@ -66,7 +67,7 @@ public class LunarEssenceBattery extends Block implements EntityBlock {
 
                 float amount = battery.storage.getEssence(EssenceTypeRegistry.LUNAR_ESSENCE.get());
                 ItemEssenceContainer.addEssence(drop,
-                        DataNEssenceRegistries.ESSENCE_TYPE_REGISTRY.getKey(EssenceTypeRegistry.ESSENCE.get()),
+                        DataNEssenceRegistries.ESSENCE_TYPE_REGISTRY.getKey(EssenceTypeRegistry.LUNAR_ESSENCE.get()),
                         amount);
             }
         }
@@ -80,7 +81,7 @@ public class LunarEssenceBattery extends Block implements EntityBlock {
 
         if (level.getBlockEntity(pos) instanceof LunarEssenceBatteryBlockEntity battery) {
             Float storedEssence = ItemEssenceContainer.getEssence(stack,
-                    DataNEssenceRegistries.ESSENCE_TYPE_REGISTRY.getKey(EssenceTypeRegistry.ESSENCE.get()));
+                    DataNEssenceRegistries.ESSENCE_TYPE_REGISTRY.getKey(EssenceTypeRegistry.LUNAR_ESSENCE.get()));
 
             if (storedEssence != null && storedEssence > 0) {
                 battery.storage.addEssence(EssenceTypeRegistry.LUNAR_ESSENCE.get(), storedEssence);

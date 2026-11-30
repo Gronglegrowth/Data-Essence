@@ -29,21 +29,21 @@ public class EssenceBatteryItem extends BlockItem {
         this.tide = tide;
     }
 
-    @Override
-    public boolean isBarVisible(ItemStack stack) {
-        return true;
-    }
+//    @Override
+//    public boolean isBarVisible(ItemStack stack) {
+//        return true;
+//    }
 
-        @Override
-    public int getBarWidth(ItemStack stack) {
-        Float amount = ItemEssenceContainer.getEssence(stack, tide);
-        return Math.round(13.0f * (amount / 10000));
-    }
+//    @Override
+//    public int getBarWidth(ItemStack stack) {
+//        Float amount = ItemEssenceContainer.getEssence(stack, tide);
+//        return Math.round(13.0f * (amount / 10000));
+//    }
 
-    @Override
-    public int getBarColor(ItemStack stack) {
-        return EssenceTypeRegistry.ESSENCE.get().getColor();
-    }
+//    @Override
+//    public int getBarColor(ItemStack stack) {
+//        return EssenceTypeRegistry.ESSENCE.get().getColor();
+//    }
 
 //    @Override
 //    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
