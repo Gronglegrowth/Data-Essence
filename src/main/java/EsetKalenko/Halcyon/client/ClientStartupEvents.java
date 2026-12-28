@@ -100,17 +100,17 @@ public class ClientStartupEvents {
         event.registerBlockEntityRenderer(BlockEntityRegistry.HARVESTER.get(), SimpleHarvesterRenderer::new);
 
         // entities normal style
-        EntityRenderers.register(EntityRegistry.ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
-        EntityRenderers.register(EntityRegistry.LUNAR_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
-        EntityRenderers.register(EntityRegistry.NATURAL_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
-        EntityRenderers.register(EntityRegistry.EXOTIC_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
-        EntityRenderers.register(EntityRegistry.BLACK_HOLE.get(), EmptyEntityRenderer::new);
-        EntityRenderers.register(EntityRegistry.ANCIENT_SENTINEL.get(), AncientSentinelRenderer::new);
-        EntityRenderers.register(EntityRegistry.ANCIENT_SENTINEL_PROJECTILE.get(), EmptyEntityRenderer::new);
-        EntityRenderers.register(EntityRegistry.ESSENCE_SLASH_PROJECTILE.get(), EssenceSlashRenderer::new);
-        EntityRenderers.register(EntityRegistry.ANCIENT_SENTINEL_LASER.get(), AncientSentinelLaserRenderer::new);
-        EntityRenderers.register(EntityRegistry.LUNAR_STRIKE.get(), LunarStrikeRenderer::new);
-        EntityRenderers.register(EntityRegistry.RIFLE_LASER.get(), RifleLaserRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.LUNAR_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.NATURAL_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.EXOTIC_ESSENCE_BOMB.get(), ThrownTrailItemRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.BLACK_HOLE.get(), EmptyEntityRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.ANCIENT_SENTINEL.get(), AncientSentinelRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.ANCIENT_SENTINEL_PROJECTILE.get(), EmptyEntityRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.ESSENCE_SLASH_PROJECTILE.get(), EssenceSlashRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.ANCIENT_SENTINEL_LASER.get(), AncientSentinelLaserRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.LUNAR_STRIKE.get(), LunarStrikeRenderer::new);
+        event.registerEntityRenderer(EntityRegistry.RIFLE_LASER.get(), RifleLaserRenderer::new);
     }
 
     @SubscribeEvent
